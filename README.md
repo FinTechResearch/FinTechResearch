@@ -1,4 +1,5 @@
-<img width="1983" height="793" alt="banner" src="https://github.com/user-attachments/assets/296c9ecd-2e4b-4efd-803c-fb6fbb7f2981" />
+<img width="1983" height="793" alt="SQLite3 Python WebApps Developer Banner" src="https://github.com/user-attachments/assets/9bde5b17-6e41-4cf7-9ad8-7a92f34c84f1" />
+
 
 <p align="center"><img width="512" height="512" alt="1" src="https://github.com/user-attachments/assets/71daa8a6-478b-4c3b-ae57-82e52883e038" /></p>
 
